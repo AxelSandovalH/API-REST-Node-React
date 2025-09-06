@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "events": "^3.3.0",
+    "json": "^11.0.0",
+    "node": "^22.19.0"
+  },
+  "devDependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mysql": "^2.18.1",
+    "nodemon": "^3.1.10"
+  }
+}
